@@ -19,7 +19,9 @@ We often find that coming up with a project idea for a group tends to be difficu
 Before class, we suggest coming up with 2-3 ideas of basic CRUD projects (to keep in your back pocket) that you can propose to your group if they cannot otherwise think of a manageable enough project.
 It's helpful to remind students that this class is meant to guide them towards creating a marketable project and not the next big thing (per se).
 
-## Git (using, and managing project workflow)
+For individual projects, you will not need to have voting of course, but talk to your mentees about what they're building and remind them that we want to develop a plan to build an MVP. That means coming down to a concrete idea and developing it. We want students to have MVP's and commit to their ideas. Individual students have been instructed to come to class with project ideas.
+
+## Git (using, and managing project workflow **For Group Projects Only)
 Once your group has decided on a project idea, get in contact with your candidate engagement manager who can then create a project repo on LaunchCode's Liftoff Projects Github account. You'll be added as an admin to the repo. You should get the GitHub usernames of each of your students and add them as collaborators, they should then fork the master. Students should work on a new branch per user story and send a pull request for you to approve. Talk to your students about committing frequently (ideally when they complete a user story). Give them a summary of what their Git workflow will look like.
 
 
