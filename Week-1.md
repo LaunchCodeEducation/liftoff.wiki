@@ -15,10 +15,12 @@
 Remind students to keep their user stories short and sweet. It's okay to work together to create user stories, in fact, we'd suggest to have students create them collaboratively.
 
 ## Keeping projects doable
+*Group Projects
 We often find that coming up with a project idea for a group tends to be difficult so we suggest deciding on a concrete way to choose group project ideas. Your students are instructed to come to class with a few ideas but deciding on it is always a chore. Using a voting system with you as the arbitrator is the best bet (don't feel too bad if students aren't happy with the decision, they've signed an agreement stating they may not be building the exact project they want to).
 Before class, we suggest coming up with 2-3 ideas of basic CRUD projects (to keep in your back pocket) that you can propose to your group if they cannot otherwise think of a manageable enough project.
 It's helpful to remind students that this class is meant to guide them towards creating a marketable project and not the next big thing (per se).
 
+*Individual Projects
 For individual projects, you will not need to have voting of course, but talk to your mentees about what they're building and remind them that we want to develop a plan to build an MVP. That means coming down to a concrete idea and developing it. We want students to have MVP's and commit to their ideas. Individual students have been instructed to come to class with project ideas.
 
 ## Git (using, and managing project workflow **For Group Projects Only)
