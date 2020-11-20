@@ -45,7 +45,7 @@ Once your group has decided on a project idea, get in contact with your candidat
 
 # Next Week
 
-Students will need to turn in the Project Outline by Friday at midnight. Encourage your students to work on developing user stories, next class we will use those user stories to create wireframes.
+Students will need to turn in the Project Outline by Friday at midnight before Class 2. Encourage your students to work on developing user stories, next class we will use those user stories to create wireframes.
 
 # Weekly Reminders
 
