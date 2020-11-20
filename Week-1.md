@@ -5,6 +5,8 @@
 
 # Assignments
 * Assignment Repo Setup
+* Project Outline
+
 # Due
 * Assignment Repo Setup
 
