@@ -27,6 +27,7 @@ We have instructed the students to come up with a few ideas of basic CRUD projec
 After you have discussed the project idea, chat about the features and the technology students want to use. Students have gone through JavaScript/Angular and Java/Spring Boot curriculum. Do students want a JavaScript frontend or do they want to write it all in Spring? What are your recommendations? Have then decide on this now as if they choose to learn and incorporate new technologies, they will have to get started on it sooner rather than later.
 
 ***Individual Projects***
+
 For individual projects, you will not need to have voting of course, but talk to your mentees about what they're building and remind them that we want to develop a plan to build an MVP. That means coming down to a concrete idea and developing it. We want students to have MVP's and commit to their ideas. Students have been instructed to come to class with project ideas.
 
 ## Creating quality User Stories
