@@ -2,10 +2,10 @@
 * Wireframing
 * Project Scope
 
-# Assignments
-* Assignment Repo Setup
+## Assignments
+* Project Planning
 # Due
-* Assignment Repo Setup
+* Project Outline
 
 # In Class
 
