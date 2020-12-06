@@ -13,7 +13,7 @@
 # Class Tips & Tricks
 
 ## Online Profiles
-*Group Resume Activity
+* Group Resume Activity
 
 1. Look through [Resume Rubric](https://learn.launchcode.org/courses/272/pages/resume-rubric) & [LaunchCode Branded Resume](https://docs.google.com/document/d/1Xr0O_ZnNizlWlUsxxCUZHL483NZWV7mmTCbWUhNVm74/edit?usp=sharing)
 2. Go through each resume section (Summary/Objective, Skills, Project Experience, Work Experience & Education) and ask students to work on that section for 5 minutes.
