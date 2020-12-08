@@ -8,7 +8,7 @@
 
 ## Due
 
-- Online Profiles needs to be graded before class.
+- Project Review, Online Profiles, Project Setup
 
 ## In Class
 
@@ -16,23 +16,29 @@ You will need to complete a Project Review for your students before the end of t
 
 ## Class Tips & Tricks
 
+### Project Review
+
+You will need to complete a project review with each of your students this week. If you are a **_Group Mentor_**, it's a good idea to do both a group-wide review and several shorter individual reviews with each of the group members.
+
+The project review should be generally brief, you need to assess your student's project progress. Ask them to present/explain what they have completed so far. Ask them about things they've struggled with and their plans for solving those issues. You're looking for a piece of functionality to be completed with the project, something like a user registration and login, adding objects to a database, searching for things, etc. you want to see some finished piece of functionality. A "Hello World" page would not pass, but having something running also does not fail. Grade to your discretion but communicate the expectation of continued work.
+
+Addition info for Group Mentors:
+* You still want to assess each individual's contributions to the group project
+* Meet with the Group for around 10 minutes discussing the Project's Progress
+* Meet with each student individually to assess their progress on user stories and how much they've done up to this point
+* When entering grades, you may have group members who did a lot and some who did little, grade accordingly: if someone did all the work, they get a passing 1, if someone did not finish their assigned work, they can get a 0.5 or 0. Basically, make sure that you're assessing the individual contribution as well.
+
 ### Online Profiles
 
-Some students may not pass the Online Profiles assignment for various reasons. After grading the Online Profiles assignment make sure to reach out to any students that did not pass the assignment. Give them direct feedback on what they need to change in order to pass the assignment. Give them a due date to make their changes and to re-submit the assignment so that it doesn't go unnoticed throughout the class.
+After grading the Online Profiles assignment make sure to reach out to any students who you think needs review. Give them direct feedback on what they need to change in order to improve their Online Profiles.
 
 ### Live Coding
 
-Students will struggle with Live Coding problems. Most students have been focused on their coding projects, and haven't done much algorithm style coding. They will forget basic things sometimes. You should review the Live Coding Problems before class so that you have a better understanding of what your students need to do to solve the problems.
-
-Most students will struggle with 1 of 2 things: breaking the problem down into small pieces, or forgetting basic syntax. You can figure out which thing they are struggling with by asking them to describe a solution in psuedocode. If they are able to talk about how they'd solve it, but then struggle it's a syntax issue. If they aren't able to talk about how they'd solve it, it's a breaking the problem down problem.
-
-### Project Review
-
-You will need to perform a project review with each of your students this week. The project review doesn't need to be a long ordeal, you simply need to make sure your student is making progress on their project. Ask them about things they've struggled with so far. You probably won't have time to help each of your students solve a technical issue in each project review. So if students are talking about technical issues, ask them about what they have done to solve that issue. What is their process when they get stuck? Are they asking other students, have they read technical documentation, have they looked for tutorials online, have they googled different versions of the same question? If they haven't tried all of those things, they should. If they are having lots of technical issues it could be a deeper issue of not understanding what they need to do to solve a problem. Have them walk you through what their project should be doing in as fine of detail as possible. If they struggle, they may not know why they are trying to do something they are attempting to do.
+Students will struggle with Live Coding problems. Most students have been focused on their coding projects, and haven't done much algorithmic style coding. They will forget basic things sometimes. Most students will struggle with the following things: breaking the problem down into small pieces, or forgetting basic syntax. Talk about strategies students can use when stuck like psuedocoding, writing test cases and testing, asking questions, etc. It's a good idea to give your students some practice problems from HackerRank, LeetCode, or any other site. The Course Manager can send over a few if needed.
 
 ## Next Week
 
-No assignments are assigned as homework this week. Encourage your students to work more towards their user stories, and to practice for their live coding assignment next week.
+No assignments are assigned as homework this week, we will now go into break. Encourage your students to work more towards their user stories, and to practice for their live coding assignment next week.
 
 # Weekly Reminders
 
