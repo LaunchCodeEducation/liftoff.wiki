@@ -1,25 +1,35 @@
 # Topics
-Live Coding
+* Technical Interviews (Behavioral Interviews)
 
 # Assignments
+* Nothing due this week
+
 # Due
-Initial project reviews are due (students should have a running project and completed user story)
+* Nothing due this week
+
 # In Class
-The course manager, instructor, volunteers, and you will facilitate live coding interviews for students. If a student passes, instruct them to work towards completing more user stories. If a student fails, talk them through potential ways to improve (You'll find more of that in the Tips & Tricks section).
 
 # Class Tips & Tricks
+## Technical Interviews
+Talk to your group about your experience with behavioral and technical interviews. A few students may have already gone on interviews with companies, so feel free to let them also share their experiences. What went well? What do you wish someone had told you? What went bad? Telling the story of your interview experience will help students gauge their expectations and readiness.
 
-# Live Coding
-Before your students go out to do their live coding interviews, remind them to take their time to ask clarifying questions, break down the problem, and use techniques like pseudocoding or test cases before jumping into code. You should have some time to talk to them about experiences you've had in technical interviews. How did you feel? How did you do? What were techniques that helped prepare you? These are all things they'd love to hear! Talking to students about a story of failure (if you have one), and how you overcame that can also help them understand that it is a process that they don't necessarily need to ace the first time. 
+It may be helpful to tie this to how intimately students should understand their projects and the technologies they've used in them so far. What should students know before stepping into an interview? What are some current industry trends you think it's important that they familiarize themselves with a bit before talking to companies?
 
-Students will still struggle with syntax and breaking down problems. A good way to prepare them for this is to get them in the habit of asking clarifying questions. Remind students that they cannot answer a question that they don't understand and that it's okay to ask questions (they'll either get answered or not)! If students don't pass, it may be helpful to pair a few together and work on an example.
+Talk about interviewing for tech roles, how would you prepare, what are general tips you may have?
 
-As you are facilitating an interview, remember to answer clarifying questions rather than an "is this correct?" type question. If you see students moving towards an incorrect solution, it's okay to prompt them to rethink their logic or even for you to ask them to talk you through their logic (they may catch where they're off).
+## Rest of Class
+There should be a significant amount of work time available for your students so direct them to work on the group project after your conversation.
 
+Beyond project work, remind students to look into Live Coding resources, practice on HackerRank, LeetCode, or one of the many tools available.
+
+# Objectives
+* Give students insight on interviews
+* Work towards completing the project
 
 # Next Week
-If students haven't passed live coding remind them to practice problems on sites like hackerrank, leetcode, or codewars. They will have a chance to make up their live coding grade either with you, the course manager, or the instructor. Students should keep working towards completing user stories.
+
+Students should be getting user stories out of the way and should keep working towards completing their projects.
 
 # Weekly Reminders
-Remind students to commit their work regularly as they complete user stories (each student in your group should have completed at least a user story by now). Also, remind them to keep working towards user stories. Again, as it's a group project, it's a great idea to pair students together to work towards user stories.
-	
+
+Remind students to keep working towards user stories. Your workflow should be fairly fluid by now, let the course manager know if you're running into troubles.
