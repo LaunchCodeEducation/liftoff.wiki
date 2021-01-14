@@ -12,8 +12,6 @@
 
 # In Class
 
-# Class Tips & Tricks
-
 ## Starting the New Class
 Start the first class with introductions! Ask each member to share their name and their answer to a silly icebreaker to cap it. [Here](https://www.quizbreaker.com/ice-breaker-questions) you can find a list of a number of icebreakers ranging from silly to more personal. I enjoy the "If you were a potato, what way would you like to be cooked?" and "Would you go to space if you knew that you could never come back to earth?" icebreaker questions–the latter for all my interstellar fans ;D. 
 
