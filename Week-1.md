@@ -15,6 +15,7 @@
 Start the first class with introductions! Ask each member to share their name and their answer to a silly icebreaker to cap it. [Here](https://www.quizbreaker.com/ice-breaker-questions) you can find a list of a number of icebreakers ranging from silly to more personal. I enjoy the "If you were a potato, what way would you like to be cooked?" and "Would you go to space if you knew that you could never come back to earth?" icebreaker questions–the latter for all my interstellar fans ;D. 
 
 After this, it's a good idea to collect your students' availability. Try to find a time outside of class that you can all meet as completing group work will require a lot of outside of class work. Schedule your first group meeting for this week!
+
 ###Keeping projects doable
 ***Group Projects***
 
