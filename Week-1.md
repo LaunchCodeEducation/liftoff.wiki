@@ -16,7 +16,7 @@ Start the first class with introductions! Ask each member to share their name an
 
 After this, it's a good idea to collect your students' availability. Try to find a time outside of class that you can all meet as completing group work will require a lot of outside of class work. Schedule your first group meeting for this week!
 
-###Keeping projects doable
+##Keeping projects doable
 ***Group Projects***
 
 Deciding on a project idea for a group tends to be difficult so we suggest using a voting system with you as the final decision maker arbiter. Direct each student, who wants to, to take 5 minutes and think about their favorite project idea and come up with a pitch. Go in a circle and allow all willing students to pitch their ideas and then vote. We'll go simple majority rules, if there is a tie, use your best judgement to decide on which project will provide enough material for the group to build something substantial. Note: don't feel bad if some students aren't happy with the decision, they've signed an agreement saying they understand that at the end of the day, this is an assignment.
