@@ -26,6 +26,6 @@ Have students complete the Liftoff to ready for placement survey after finishing
 * Every student in your group should have a grade for resumes, live coding, mock interviews, and live coding.
 
 
-# Weekly Reminders
+# Reminder
 
 If you have any students who still need to complete Live Coding or Mock Interviews, please direct to contact the course manager. They will have to complete these things with the course manager or apply online for the apprenticeship program.
