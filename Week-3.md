@@ -2,25 +2,25 @@
 * Online Profiles (Resume, LinkedIn, Github)
 
 # Assignments
-* LaunchCode Branded Resume
-* LinkedIn profile
-* Github
+### Due Today
+* Online Profiles (Draft of LaunchCode Branded Resume)
+* Project Planning
 
-# Due
+### For Next Class
+* Project Review 1
 
 # In Class
 
-# Class Tips & Tricks
+### Online Profiles & Resume Reviews
 
-## Online Profiles
-* Group Resume Activity
+During resume reviews, facilitators will direct students to:
 
 1. Look through [Resume Rubric](https://learn.launchcode.org/courses/272/pages/resume-rubric) & [LaunchCode Branded Resume](https://docs.google.com/document/d/1Xr0O_ZnNizlWlUsxxCUZHL483NZWV7mmTCbWUhNVm74/edit?usp=sharing)
-2. Go through each resume section (Summary/Objective, Skills, Project Experience, Work Experience & Education) and ask students to work on that section for 5 minutes.
-3. Direct a conversation on each section, think about talking about your own resume, what advice do you have to give? How can students best communicate their skills?
-4. After talking about each section, pair students together to chat about their specific resumes.
+2. Go through each resume section (Summary/Objective, Skills, Project Experience, Work Experience & Education) and discuss potential improvements and ways to both communicate and highlight their skills.
 
-Direct students to complete the LaunchCode Branded resume template. Remind them not to change the template! Also remind them to paste with destination formatting (probably shift + paste)!
+After students have gone through resume reviews, it may be a good idea to pair them together to chat about their specific resumes.
+
+Remind students to not to change the template! Also remind them to paste with destination formatting (likely shift + paste)!
 
 LinkedIn profiles are great networking tools so talk to students about how LinkedIn can be used to generally make more connections and learn about things. Remind them that a LinkedIn profile is helpful in your future job search. Direct them to connect with each other.
 
@@ -28,7 +28,7 @@ After students have worked on resume, use the rest of class as open work time! H
 
 ## Progress
 
-At this point, you should have your project planning out of the way and have started or should start to actually write code (if they haven't already) for their projects. 
+At this point, students should have their project planning out of the way and should have started or should start to write code and implement user stories.
 
 # Objectives
 * Complete a resume and LinkedIn Profile
@@ -37,8 +37,8 @@ At this point, you should have your project planning out of the way and have sta
 
 # Next Week
 
-Really push students to start getting code out, if they haven't they should! The first project review is next class and they'll need to have something running.
+Really push students to start getting code out, if they haven't they should! The first project review is next class and they'll need to have something running. Students should work towards completing their first feature before the next class.
 
 # Weekly Reminders
 
-Work towards implementing user stories in code. Get working to complete something viable to pass the project review next week.
+Work towards implementing user stories in code. Get working to complete something viable to pass the project review next week. Take attendance!
