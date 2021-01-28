@@ -38,7 +38,8 @@ For individual projects, you will not need to have voting of course, but talk to
 Remind students to keep their user stories short and sweet. If your students are building a group project, it's okay for them to work together to create user stories, in fact, we'd suggest to have students create them collaboratively. For individual projects, students can consult but make sure they're still writing their own.
 
 ## Git
-All students should read our [Git Refresher](https://education.launchcode.org/liftoff/modules/git/git-refresher.html#git-refresher). Group Project students should read our [Group Project Git Workflow](https://education.launchcode.org/liftoff/modules/git/git-workflow.html#git-workflow).
+* All students need to read our [Git Refresher](https://education.launchcode.org/liftoff/modules/git/git-refresher.html#git-refresher)
+* Group Project students need to read our [Group Project Git Workflow](https://education.launchcode.org/liftoff/modules/git/git-workflow.html#git-workflow).
 
 
 # Objectives
