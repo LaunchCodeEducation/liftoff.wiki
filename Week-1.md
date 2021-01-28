@@ -7,14 +7,15 @@
 * Project Outline
 
 # Due
-## These are Assignments Due for Students by Class 1 and were assigned beforehand*
+### These are Assignments Due for Students by Class 1 and were assigned beforehand*
 * Assignment Repo Setup
 * Code of Conduct
 * Liftoff Agreement
 * Project Ideas
 
 # In Class
-### Starting the New Class
+
+## Starting the New Class
 
 Start the first class with introductions! Circle up and go around the group starting with yourself. Introduce yourself and have students do the same. Students should state what they want to get out of this class, and state at least one idea they have for a project for this class.
 
