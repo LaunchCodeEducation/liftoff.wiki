@@ -21,7 +21,7 @@ Volunteers will call students away from the group to take them through Live Codi
 
 > Talk about interviewing for tech roles, how would you prepare, what are general tips you may have?
 
-## Work on the Project
+### Work on the Project
 > There should be a significant amount of work time available for your students so direct them to work on the group project.
 
 > Beyond project work, remind students to look into Live Coding resources, practice on HackerRank, LeetCode, or one of the many tools available.
