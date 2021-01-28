@@ -4,7 +4,7 @@
 
 # Assignments
 ### Due Today
-*Live Coding
+* Live Coding
 
 ### For Next Class
 * Nothing due next week, continue project work
