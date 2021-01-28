@@ -6,7 +6,8 @@
 # Assignments
 * Project Outline
 
-# Due (These are Assignments Due for Students by Class 1 and were assigned beforehand)
+# Due
+## These are Assignments Due for Students by Class 1 and were assigned beforehand
 * Assignment Repo Setup
 * Code of Conduct
 * Liftoff Agreement
