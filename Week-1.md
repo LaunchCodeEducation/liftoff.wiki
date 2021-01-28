@@ -50,3 +50,4 @@ All students should read our [Git Refresher](https://education.launchcode.org/li
 Students will need to turn in the Project Outline 3 days after Class 1 and before Class 2. Encourage your students to work on developing user stories, next class we will use those user stories to create wireframes.
 
 # Weekly Reminders
+* Take Attendance!
