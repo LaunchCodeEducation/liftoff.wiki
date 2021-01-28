@@ -3,10 +3,10 @@
 * Project Scope
 
 # Assignments
-## Due Today
+### Due Today
 * Project Outline
 
-## For Next Class
+### For Next Class
 * Project Planning
 
 
