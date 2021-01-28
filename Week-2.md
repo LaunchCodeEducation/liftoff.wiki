@@ -32,7 +32,7 @@ After some preliminary wireframes, if you do not already have one, assign one me
 * Get working on user stories
 
 # Next Week
-* Continue encouraging your students to work on developing user stories. Next class we'll work on resumes. Assign them user stories/wireframes to implement and direct them to get started on making a [LaunchCode Branded Resume](https://education.launchcode.org/liftoff/modules/career/online-profiles.html).
+Continue encouraging your students to work on developing user stories. Next class we'll work on resumes. Assign them user stories/wireframes to implement and direct them to get started on making a [LaunchCode Branded Resume](https://education.launchcode.org/liftoff/modules/career/online-profiles.html).
 
 # Weekly Reminders
 * Don't forget attendance, keep working towards completing user stories, & direct students to. get those wireframes into code.
