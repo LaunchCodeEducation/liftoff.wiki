@@ -10,8 +10,6 @@
 
 # In Class
 
-# Class Tips & Tricks
-
 ## Minimum Viable Product
 As students write user stories, it's important to communicate with them the importance of working on actionable points. Many students will have lots of ambition, for these early weeks focus on getting the foundations of the project laid out. Communicate with them that they want to build a Minimum Viable Product (MVP) rather than the most robust thing ever. As they near completion with an MVP, then they should start implementing more complex features.
 
