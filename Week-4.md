@@ -1,44 +1,53 @@
 # Topics
-
-- Live Coding
-- Working with a Mentor
-- Project Review
+* Live Coding
+* Working with a Mentor
+* Project Review
 
 # Assignments
+### Due Today
+* Project Review
+* Project Setup
 
-## Due
+### For Next Class
+* Live Coding
 
-- Project Review, Online Profiles, Project Setup
 
 ## In Class
 
 You will need to complete a Project Review for your students before the end of the class.
 
-## Class Tips & Tricks
-
 ### Project Review
 
-You will need to complete a project review with each of your students this week. If you are a **_Group Mentor_**, it's a good idea to do both a group-wide review and several shorter individual reviews with each of the group members.
+You will need to complete a project review with each of your students this week. If you are a ** Group Mentor **, you should do both a group-wide review and several shorter individual reviews with each of the group members.
 
-The project review should be generally brief, you need to assess your student's project progress. Ask them to present/explain what they have completed so far. Ask them about things they've struggled with and their plans for solving those issues. You're looking for a piece of functionality to be completed with the project, something like a user registration and login, adding objects to a database, searching for things, etc. you want to see some finished piece of functionality. A "Hello World" page would not pass, but having something running also does not fail. Grade to your discretion but communicate the expectation of continued work.
+The project review should be generally brief, you need to assess your student's project progress. Ask them to present/explain what they have completed so far. Ask them about things they've struggled with and their plans for solving those issues. You're looking for a piece of functionality to be completed with the project, something like a user registration and login, adding objects to a database, searching for things, etc. you want to see some finished piece of functionality. A "Hello World" page would not be sufficient for a passing score. Generally, look to ask the student the following questions:
+
+> * What have they been working on most recently?
+> * What code design decisions did you make, and why? For example, how did you design your model classes and controllers?
+> * What has been the most challenging aspect of your project so far? How did you overcome it?
+> * What are you working on next? Provide some tips for their next set of stories.
+
+Look out for these red flags:
+
+> * Student does not have a project repo set up
+> * Student has not completed any stories yet and has made no significant progress toward completing a story
+> * Student work seems to be highly derivative, with little to no original work (e.g. they are building a blog app based on a tutorial)
+
+If students have made reasonable progress on their projects without hitting those red flags, they pass.
 
 Addition info for Group Mentors:
-* You still want to assess each individual's contributions to the group project
+* You want to assess both each individual's contributions to the group project and the group's as a whole
 * Meet with the Group for around 10 minutes discussing the Project's Progress
 * Meet with each student individually to assess their progress on user stories and how much they've done up to this point
-* When entering grades, you may have group members who did a lot and some who did little, grade accordingly: if someone did all the work, they get a passing 1, if someone did not finish their assigned work, they can get a 0.5 or 0. Basically, make sure that you're assessing the individual contribution as well.
 
-### Online Profiles
-
-After grading the Online Profiles assignment make sure to reach out to any students who you think needs review. Give them direct feedback on what they need to change in order to improve their Online Profiles.
 
 ### Live Coding
 
-Students will struggle with Live Coding problems. Most students have been focused on their coding projects, and haven't done much algorithmic style coding. They will forget basic things sometimes. Most students will struggle with the following things: breaking the problem down into small pieces, or forgetting basic syntax. Talk about strategies students can use when stuck like psuedocoding, writing test cases and testing, asking questions, etc. It's a good idea to give your students some practice problems from HackerRank, LeetCode, or any other site. The Course Manager can send over a few if needed.
+Students will struggle with Live Coding problems. Most students have been focused on their coding projects, and haven't done much algorithmic style coding. Most students will struggle with one of two things: breaking the problem down into small pieces, or forgetting basic syntax. Talk about strategies students can use when stuck like the psuedocoding, writing test cases and testing, asking questions, etc. It's a good idea to give your students some practice problems from HackerRank, LeetCode, or any other site (choose "easy" level algorithmic problems). The Course Manager can send over a few if needed. Most of the questions we ask will have students loop through some kind of collection and manipulate the data in that collection.
 
 ## Next Week
 
-No assignments are assigned as homework this week, we will now go into break. Encourage your students to work more towards their user stories, and to practice for their live coding assignment next week.
+No assignments are assigned as homework this week, we will now go into break. Encourage your students to work more towards their user stories, and push them to practice for their live coding assignment next week.
 
 # Weekly Reminders
 
