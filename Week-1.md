@@ -5,7 +5,7 @@
 
 # Assignments
 
-### Due Today – These are Assignments Due for Students by Class 1 and were assigned beforehand
+### Due Today – These are Assignments due by Class 1 and were assigned, to students, beforehand
 * Assignment Repo Setup
 * Code of Conduct
 * Liftoff Agreement
