@@ -4,14 +4,15 @@
 * Project Ideation
 
 # Assignments
-* Project Outline
 
-# Due
-### These are Assignments Due for Students by Class 1 and were assigned beforehand*
+###Due Today – These are Assignments Due for Students by Class 1 and were assigned beforehand
 * Assignment Repo Setup
 * Code of Conduct
 * Liftoff Agreement
 * Project Ideas
+
+###For Next Class
+* Project Outline
 
 # In Class
 
