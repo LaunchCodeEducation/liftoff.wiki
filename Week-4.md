@@ -22,16 +22,16 @@ You will need to complete a project review with each of your students this week.
 
 The project review should be generally brief, you need to assess your student's project progress. Ask them to present/explain what they have completed so far. Ask them about things they've struggled with and their plans for solving those issues. You're looking for a piece of functionality to be completed with the project, something like a user registration and login, adding objects to a database, searching for things, etc. you want to see some finished piece of functionality. A "Hello World" page would not be sufficient for a passing score. Generally, look to ask the student the following questions:
 
-> * What have they been working on most recently?
-> * What code design decisions did you make, and why? For example, how did you design your model classes and controllers?
-> * What has been the most challenging aspect of your project so far? How did you overcome it?
-> * What are you working on next? Provide some tips for their next set of stories.
+* What have they been working on most recently?
+* What code design decisions did you make, and why? For example, how did you design your model classes and controllers?
+* What has been the most challenging aspect of your project so far? How did you overcome it?
+* What are you working on next? Provide some tips for their next set of stories.
 
 Look out for these red flags:
 
-> * Student does not have a project repo set up
-> * Student has not completed any stories yet and has made no significant progress toward completing a story
-> * Student work seems to be highly derivative, with little to no original work (e.g. they are building a blog app based on a tutorial)
+* Student does not have a project repo set up
+* Student has not completed any stories yet and has made no significant progress toward completing a story
+* Student work seems to be highly derivative, with little to no original work (e.g. they are building a blog app based on a tutorial)
 
 If students have made reasonable progress on their projects without hitting those red flags, they pass.
 
