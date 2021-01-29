@@ -5,6 +5,8 @@
 ### Due Today
 * Project Review 2
 * All Assignments not previously submitted
+### Optional
+* Deploying your apps!
 
 # In Class
 Class today will likely have a shorter lecture. You will need to run students though their final Project Review
