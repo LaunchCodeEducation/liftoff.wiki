@@ -13,6 +13,7 @@ This week, we will be bringing in the LaunchCode Company Team to talk with the c
 
 We do not officially have any assignments due today, but class should be used as a work day. Pair students together and have them practice interviewing each other with sample questions from the prep work. Direct students to complete their Liftoff to Ready for Placement survey after that, and the remainder of class will be used as project work time.
 
+
 # Objectives
 * Work towards project completion
 * Understand Apprenticeship process
