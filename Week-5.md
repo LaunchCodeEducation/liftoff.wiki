@@ -4,15 +4,14 @@
 
 # Assignments
 ### Due Today
-* Live Coding
+* Nothing
 
 ### For Next Class
-* Nothing due next week, continue project work
+*Live Coding Interviews
 
 # In Class
-
-## Live Coding & Technical Interviews
-Volunteers will call students away from the group to take them through Live Coding interviews. In the interim you can do two things:
+**Live Coding**
+Students will struggle with Live Coding problems. Most students have been focused on their coding projects, and haven't done much algorithmic style coding. Most students will struggle with one of two things: breaking the problem down into small pieces, or forgetting basic syntax. Talk about strategies students can use when stuck like the psuedocoding, writing test cases and testing, asking questions, etc. It's a good idea to give your students some practice problems from HackerRank, LeetCode, or any other site (choose "easy" level algorithmic problems). The Course Manager can send over a few if needed. Most of the questions we ask will have students loop through some kind of collection and manipulate the data in that collection.
 
 ### Provide Insight on Interviews
 > Talk to your group about your experience with behavioral and technical interviews. A few students may have already gone on interviews with companies, so feel free to let them also share their experiences. What went well? What do you wish someone had told you? What went bad? Telling the story of your interview experience will help students gauge their expectations and readiness.
