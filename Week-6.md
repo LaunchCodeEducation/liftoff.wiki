@@ -9,7 +9,8 @@
 * Mock Interviews
 
 # In Class
-This week, we will be bringing in the LaunchCode Company Team to talk with the class about the apprenticeship process and what they should expect after completing Liftoff.
+## Live Coding & Technical Interviews
+Volunteers will call students away from the group to take them through Live Coding interviews. In the interim you can do two things:
 
 We do not officially have any assignments due today, but class should be used as a work day. Pair students together and have them practice interviewing each other with sample questions from the prep work. Direct students to complete their Liftoff to Ready for Placement survey after that, and the remainder of class will be used as project work time.
 
