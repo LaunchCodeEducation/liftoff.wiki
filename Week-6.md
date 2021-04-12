@@ -3,22 +3,20 @@
 
 # Assignments
 ### Due Today
-* Liftoff to Ready for Placement Survey
+* Nothing
 
 ### For Next Class
-* Mock Interviews
+* Mock Technical Interviews
 
 # In Class
-## Live Coding & Technical Interviews
-Volunteers will call students away from the group to take them through Live Coding interviews. In the interim you can do two things:
 
-We do not officially have any assignments due today, but class should be used as a work day. Pair students together and have them practice interviewing each other with sample questions from the prep work. Direct students to complete their Liftoff to Ready for Placement survey after that, and the remainder of class will be used as project work time.
-
+## Mock Behavioral Interviews
+Today students will have to complete their mock interview (practice interview) a volunteer. Volunteers will call students one at a time to complete mock interviews. Students should look to answer questions using some variation of the STAR method or the Claim/Evidence model; Claims being initial answers and Evidence being stories that illustrate that specific example. Remind students that they do not need to or maybe, should not, answer each question immediately, suggest they take a few seconds and think about their specific example (Evidence!) before they communicate it!
 
 # Objectives
 * Work towards project completion
 * Understand Apprenticeship process
-* Complete Apprenticeship Survey
+
 
 # Next Week
 If students haven't passed live coding remind them to practice problems on sites like hackerrank, leetcode, or codewars. They will have a chance to make up their live coding grade either with the course manager, the instructor, or you. Students should keep working towards completing user stories.
