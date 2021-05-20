@@ -6,12 +6,12 @@
 * Nothing
 
 ### For Next Class
-* Mock Technical Interviews
+* Mock Behavioral Interviews
 
 # In Class
 
-## Mock Behavioral Interviews
-Today students will have to complete their mock interview (practice interview) a volunteer. Volunteers will call students one at a time to complete mock interviews. Students should look to answer questions using some variation of the STAR method or the Claim/Evidence model; Claims being initial answers and Evidence being stories that illustrate that specific example. Remind students that they do not need to or maybe, should not, answer each question immediately, suggest they take a few seconds and think about their specific example (Evidence!) before they communicate it!
+## Mock Behavioral Interview Practice
+Today students will have to practice their behavioral interview skills. Students should look to answer questions using some variation of the STAR method or the Claim/Evidence model; Claims being initial answers and Evidence being stories that illustrate that specific example. Remind students that they do not need to or maybe, should not, answer each question immediately, suggest they take a few seconds and think about their specific example (Evidence!) before they communicate it!
 
 # Objectives
 * Work towards project completion
