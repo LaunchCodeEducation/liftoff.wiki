@@ -9,6 +9,10 @@
 * Mock Behavioral Interviews
 
 # In Class
+## Live Coding
+Volunteers will call students away from the group to take them through Live Coding interviews. In the interim you can do two things:
+
+We do not officially have any assignments due today, but class should be used as a work day. Pair students together and have them practice interviewing each other with sample questions from the prep work. 
 
 ## Mock Behavioral Interview Practice
 Today students will have to practice their behavioral interview skills. Students should look to answer questions using some variation of the STAR method or the Claim/Evidence model; Claims being initial answers and Evidence being stories that illustrate that specific example. Remind students that they do not need to or maybe, should not, answer each question immediately, suggest they take a few seconds and think about their specific example (Evidence!) before they communicate it!
