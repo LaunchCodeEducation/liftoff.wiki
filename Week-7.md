@@ -10,7 +10,7 @@
 ### For Next Class
 * Project Review 2
 
-Volunteers will call students away from the group to take them through Live Coding interviews. In the interim you can do two things:
+Volunteers will call students away from the group to take them through Mock Behavioral interviews. In the interim you can do two things:
 
 We do not officially have any assignments due today, but class should be used as a work day. Pair students together and have them practice interviewing each other with sample questions from the prep work. Direct students to complete their Liftoff to Ready for Placement survey after that, and the remainder of class will be used as project work time.
 
