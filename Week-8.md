@@ -20,12 +20,11 @@ The project review should be generally brief, you need to assess your student's 
 * What have they been working on most recently?
 * What code design decisions did you make, and why? For example, how did you design your model classes and controllers?
 * What has been the most challenging aspect of your project so far? How did you overcome it?
-* What are you working on next? Provide some tips for their next set of stories.
+* What are you working on next? Provide some tips for their next set of stories. Even though Liftoff will be wrapping up soon, encourage your learners to continue building on their project.
 
 Look out for these red flags:
 
-* Student does not have a project repo set up
-* Student has not completed any stories yet and has made no significant progress toward completing a story
+* Student has not completed any new user stories since the last Project Review.
 * Student work seems to be highly derivative, with little to no original work (e.g. they are building a blog app based on a tutorial)
 
 If students have made reasonable progress on their projects without hitting those red flags and are at least close to an MVP, they pass.
