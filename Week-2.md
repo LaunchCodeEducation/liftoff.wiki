@@ -2,13 +2,18 @@
 * Wireframing
 * Project Scope
 
-# Assignments
+# Part-Time Students
+## Assignments
 ### Due Today
 * Project Outline
 
 ### For Next Class
 * Project Planning
 
+# Full-Time Students
+## Assignments
+### Due Today
+* Project Plan
 
 # In Class
 
@@ -31,8 +36,8 @@ After some preliminary wireframes, if you do not already have one, assign one me
 * Make running "Hello World"
 * Get working on user stories
 
-# Next Week
+# Next Lesson
 Continue encouraging your students to work on developing user stories. Next class we'll work on resumes. Assign them user stories/wireframes to implement and direct them to get started on making a [LaunchCode Branded Resume](https://education.launchcode.org/liftoff/modules/career/online-profiles.html).
 
-# Weekly Reminders
+# Classroom Reminders
 * Don't forget attendance, keep working towards completing user stories, & direct students to. get those wireframes into code.
