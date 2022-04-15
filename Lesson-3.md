@@ -1,13 +1,26 @@
 # Topics
 * Online Profiles (Resume, LinkedIn, Github)
 
-# Assignments
+# Part-Time Students
+## Assignments
 ### Due Today
 * Online Profiles (Draft of LaunchCode Branded Resume)
 * Project Planning
+* Live Coding Practice
 
 ### For Next Class
 * Project Review 1
+
+# Full-Time Students
+## Assignments
+### Due Today
+* Online Profiles (Draft of LaunchCode Branded Resume)
+* Project Planning
+* Live Coding Practice
+
+### For Next Class
+* Project Work Day
+* Project Review end of Lesson 4 class
 
 # In Class
 
@@ -20,11 +33,11 @@ During resume reviews, facilitators will direct students to:
 
 After students have gone through resume reviews, it may be a good idea to pair them together to chat about their specific resumes.
 
-Remind students to not to change the template! Also remind them to paste with destination formatting (likely shift + paste)!
+Remind students not to change the template! Also, remind them to paste with destination formatting (likely shift + paste)!
 
 LinkedIn profiles are great networking tools so talk to students about how LinkedIn can be used to generally make more connections and learn about things. Remind them that a LinkedIn profile is helpful in your future job search. Direct them to connect with each other.
 
-After students have worked on resume, use the rest of class as open work time! Have students implement user stories & work on projects.
+After students have worked on resumes, use the rest of class as open work time! Have students implement user stories & work on projects.
 
 ## Progress
 
@@ -35,10 +48,11 @@ At this point, students should have their project planning out of the way and sh
 * Complete Project Setup
 * Start writing code for projects
 
-# Next Week
+# Next Lesson
 
 Really push students to start getting code out, if they haven't they should! The first project review is next class and they'll need to have something running. Students should work towards completing their first feature before the next class.
 
-# Weekly Reminders
+# Classroom Reminders
 
-Work towards implementing user stories in code. Get working to complete something viable to pass the project review next week. Take attendance!
+* Work towards implementing user stories in code. Get working to complete something viable to pass the project review next week. 
+* Take attendance!
