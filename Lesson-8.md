@@ -9,18 +9,18 @@
 * Deploying your apps!
 
 # In Class
-Class today will likely have a shorter lecture. You will need to run students though their final Project Review
+Class today will likely have a shorter lecture. You will need to run students through their final Project Review
 
 ### Project Review 2
 
-You will need to complete a project review with each of your students this week. If you are a ** Group Mentor **, you should do both a group-wide review and several shorter individual reviews with each of the group members.
+You will need to complete a project review with each of your students this week. If you are a **Group Mentor**, you should do both a group-wide review and several shorter individual reviews with each of the group members.
 
 The project review should be generally brief, you need to assess your student's project progress. Ask them to present/explain what they have completed so far. Ask them about things they've struggled with and their plans for solving those issues. You're looking to see how close your student(s) got to an MVP.
 
 * What have they been working on most recently?
 * What code design decisions did you make, and why? For example, how did you design your model classes and controllers?
 * What has been the most challenging aspect of your project so far? How did you overcome it?
-* What are you working on next? Provide some tips for their next set of stories. Even though Liftoff will be wrapping up soon, encourage your learners to continue building on their project.
+* What are you working on next? Provide some tips for their next set of stories. Even though Liftoff will be wrapping up soon, encourage your learners to continue building on their projects.
 
 Look out for these red flags:
 
@@ -31,11 +31,11 @@ If students have made reasonable progress on their projects without hitting thos
 
 Addition info for Group Mentors:
 * You want to assess both each individual's contributions to the group project and the group's as a whole
-* Meet with the Group for around 10 minutes discussing the Project's Progress
+* Meet with the Group for around 10 minutes to discuss the Project's Progress
 * Meet with each student individually to assess their progress on user stories and how much they've done up to this point
 
 
-Discuss any unfinished user stories, how could they be implemented? Encourage your students to continue building either this project or new ones. Do you have any advice for them for deploying? What do you think are good resources for doing so? How do you think they should pursue continued self education?
+Discuss any unfinished user stories, how could they be implemented? Encourage your students to continue building either this project or new ones. Do you have any advice for them for deploying? What do you think are good resources for doing so? How do you think they should pursue continued self-education?
 
 Have students complete and submit any assignments they have not.
 
